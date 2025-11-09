@@ -1,0 +1,14 @@
+Reference,Qty,Value,DNP,Exclude from BOM,Exclude from Board,Footprint,Datasheet,íPâøjpy,çáåvjpy
+"C1,C2,C3",3,1u,,,,Capacitor_SMD:C_0805_2012Metric,~,2,6
+C4,1,0.01u,,,,Capacitor_SMD:C_0805_2012Metric,~,1.23,1.23
+"C5,C6,C7",3,0.1u,,,,Capacitor_SMD:C_0805_2012Metric,~,1.86,5.58
+"D1,D2",2,1N4148W,,,,Diode_SMD:D_SOD-123,https://www.vishay.com/docs/85748/1n4148w.pdf,4,8
+"H1,H2",2,MountingHole,,"ÈÉ®ÂìÅË°®„Åã„ÇâÈô§Â§ÅE,"",MountingHole:MountingHole_3.2mm_M3""",~,,,0,0
+J1,1,AS5600,,,,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,~,476,476
+J2,1,UPDI,,,,Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical,~,12,12
+J3,1,USART,,,,Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal,~,12,12
+J4,1,NJM12877F,,,,Package_TO_SOT_SMD:SOT-23-5,~,40,40
+"R1,R2,R4,R5,R6,R7",6,10k,,,,Resistor_SMD:R_0805_2012Metric,~,1.76,10.56
+R3,1,470,,,,Resistor_SMD:R_0805_2012Metric,~,3.88,3.88
+U1,1,ATtiny402-SS,,,,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,http://ww1.microchip.com/downloads/en/DeviceDoc/ATtiny202-402-AVR-MCU-with-Core-Independent-Peripherals_and-picoPower-40001969A.pdf,70,70
+,,,,,,,,,ñÒ1200â~
